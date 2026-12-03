@@ -105,7 +105,7 @@ function Chat({ threadId }: { threadId: string }) {
           </Text>
         }
         renderItem={({ item }) => <MessageParts message={item} />}
-        ListFooterComponent={status === "submitted" ? <ActivityIndicator /> : null}
+        ListFooterComponent={status === "submitted" ? <ActivityIndicator /> : undefined}
       />
 
       <View className="flex-row items-center gap-2 border-t border-border p-4">
