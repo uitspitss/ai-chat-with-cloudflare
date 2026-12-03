@@ -38,7 +38,8 @@
           "photosPermission": "添付するファイルを選ぶときに写真ライブラリへアクセスします。"
         }
       ],
-      "expo-sharing"
+      "expo-sharing",
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true,
