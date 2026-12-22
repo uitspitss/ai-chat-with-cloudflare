@@ -2,6 +2,7 @@ import { getAgentByName } from "agents";
 import type { ConversationStore } from "../../domain/ports/conversation-store";
 import type { Bindings } from "../../env";
 import type { ChatAgent } from "../../presentation/agent/chat-agent";
+import { isIsolateAbort } from "./isolate-abort";
 
 /**
  * 会話履歴は ChatAgent（Durable Object）内蔵の SQLite にあるので、
@@ -25,9 +26,4 @@ export function createAgentConversationStore(namespace: Bindings["ChatAgent"]): 
       }
     },
   };
-}
-
-/** 破棄に伴う isolate の abort か。それ以外（バインディング不正など）は握り潰さない。 */
-function isIsolateAbort(cause: unknown): boolean {
-  return cause instanceof Error && /reset because|abort/i.test(cause.message);
 }
