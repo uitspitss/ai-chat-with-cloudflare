@@ -91,7 +91,7 @@ importers:
     dependencies:
       '@better-auth/expo':
         specifier: ~1.7.0
-        version: 1.7.32(f9aa2eef6a9cf6cf7bd20dc602713694)
+        version: 1.7.32(0dc0243ff00b2769058d3d62ad0b39de)
       '@cloudflare/ai-chat':
         specifier: 'catalog:'
         version: 0.13.0(@ai-sdk/react@4.0.65(react@19.3.1)(zod@4.6.7))(agents@0.38.1(@ai-sdk/provider@4.0.40)(@ai-sdk/react@4.0.65(react@19.3.1)(zod@4.6.7))(@babel/core@7.29.17(supports-color@10.2.2))(@babel/plugin-transform-runtime@7.29.7(@babel/core@7.29.17(supports-color@10.2.2))(supports-color@10.2.2))(@babel/runtime@7.29.15)(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/server@2.4.0)(ai@7.0.188(zod@4.6.7))(react@19.3.1)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))(zod@4.6.7))(ai@7.0.188(zod@4.6.7))(react@19.3.1)
@@ -115,7 +115,7 @@ importers:
         version: 7.0.188(zod@4.6.7)
       better-auth:
         specifier: ~1.7.0
-        version: 1.7.32(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@4.1.12)
+        version: 1.7.32(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261223.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@4.1.12)
       expo:
         specifier: ~58.1.0
         version: 58.1.5(80ff427b94b8d984ee095a5ec1ea0964)
@@ -191,7 +191,7 @@ importers:
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^5.20260811.1
-        version: 5.20261217.1
+        version: 5.20261223.1
       '@tailwindcss/postcss':
         specifier: ^4.3.3
         version: 4.3.5
@@ -209,10 +209,10 @@ importers:
         version: 4.0.113(zod@4.6.7)
       '@better-auth/drizzle-adapter':
         specifier: ^1.6.27
-        version: 1.7.32(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.2.19)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))
+        version: 1.7.32(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.2.19)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261223.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))
       '@better-auth/expo':
         specifier: ~1.7.0
-        version: 1.7.32(5af009257588a0e8688ed5d814f9cf49)
+        version: 1.7.32(fadc7ced90290e1dd8501a89d82a717c)
       '@cloudflare/ai-chat':
         specifier: 'catalog:'
         version: 0.13.0(@ai-sdk/react@4.0.65(react@19.3.1)(zod@4.6.7))(agents@0.38.1(@ai-sdk/provider@4.0.40)(@ai-sdk/react@4.0.65(react@19.3.1)(zod@4.6.7))(@babel/core@8.0.1)(@babel/runtime@8.1.3)(@modelcontextprotocol/client@2.4.0)(@modelcontextprotocol/server@2.4.0)(ai@7.0.188(zod@4.6.7))(react@19.3.1)(rolldown@1.6.0)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))(zod@4.6.7))(ai@7.0.188(zod@4.6.7))(react@19.3.1)
@@ -230,10 +230,10 @@ importers:
         version: 7.0.188(zod@4.6.7)
       better-auth:
         specifier: ~1.7.0
-        version: 1.7.32(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@4.1.12)
+        version: 1.7.32(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261223.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@4.1.12)
       drizzle-orm:
         specifier: 'catalog:'
-        version: 0.45.4(@cloudflare/workers-types@5.20261217.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9)
+        version: 0.45.4(@cloudflare/workers-types@5.20261223.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9)
       hono:
         specifier: 'catalog:'
         version: 4.13.28
@@ -255,7 +255,7 @@ importers:
         version: 4.0.40
       '@cloudflare/workers-types':
         specifier: ^5.20260811.1
-        version: 5.20261217.1
+        version: 5.20261223.1
       '@dotenvx/dotenvx':
         specifier: 'catalog:'
         version: 2.38.2
@@ -309,7 +309,7 @@ importers:
         version: 7.0.188(zod@4.6.7)
       better-auth:
         specifier: ~1.7.0
-        version: 1.7.32(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@4.1.12)
+        version: 1.7.32(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261223.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@4.1.12)
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -340,7 +340,7 @@ importers:
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^5.20260811.1
-        version: 5.20261217.1
+        version: 5.20261223.1
       '@storybook/addon-a11y':
         specifier: ^10.5.7
         version: 10.6.11(storybook@10.6.11(@types/react@19.3.4)(prettier@3.10.2)(react@19.3.1))
@@ -422,7 +422,7 @@ importers:
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^5.20260811.1
-        version: 5.20261217.1
+        version: 5.20261223.1
       '@repo/server':
         specifier: workspace:*
         version: link:../../apps/server
@@ -438,7 +438,7 @@ importers:
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^5.20260811.1
-        version: 5.20261217.1
+        version: 5.20261223.1
       vitest:
         specifier: ^4.1.10
         version: 4.1.12(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@4.1.12)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -1207,6 +1207,9 @@ packages:
 
   '@cloudflare/workers-types@5.20261217.1':
     resolution: {integrity: sha512-0Mav2trcrOoKasQhMZ23WjvmwMMRGfM2obbKsn24dWEq6i/75pZHy/4qNLkqrPQZjNG1N02o3zZokwbw74Zdqg==}
+
+  '@cloudflare/workers-types@5.20261223.1':
+    resolution: {integrity: sha512-PEjuRkN/BvRDV2Wi56s2LQLjmQplNfApEa9eA27NLV+Nk5NGjSpoharpasnc16Dxs7TesTsu+fsN3FOqXdGiHA==}
 
   '@cloudflare/workers-utils@0.67.1':
     resolution: {integrity: sha512-VOobtXfJ3bn1+SxNNywwKzP/I0hxteHygZI8hPjoxqXSBgsIARDrhCuLE3pkhiMCjSep/I9BBhaKjHKqW85otA==}
@@ -8677,26 +8680,26 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
-  '@better-auth/drizzle-adapter@1.7.32(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.2.19)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))':
+  '@better-auth/drizzle-adapter@1.7.32(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.2.19)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261223.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))':
     dependencies:
       '@better-auth/core': 1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.2.19)(kysely@0.29.9)(nanostores@1.5.5)
       '@better-auth/utils': 0.5.3
     optionalDependencies:
-      drizzle-orm: 0.45.4(@cloudflare/workers-types@5.20261217.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9)
+      drizzle-orm: 0.45.4(@cloudflare/workers-types@5.20261223.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9)
 
-  '@better-auth/expo@1.7.32(5af009257588a0e8688ed5d814f9cf49)':
+  '@better-auth/expo@1.7.32(0dc0243ff00b2769058d3d62ad0b39de)':
     dependencies:
       '@better-auth/core': 1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.2.19)(kysely@0.29.9)(nanostores@1.5.5)
       '@better-fetch/fetch': 1.3.3
-      better-auth: 1.7.32(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@4.1.12)
+      better-auth: 1.7.32(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261223.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@4.1.12)
       better-call: 1.4.6(zod@4.6.7)
       zod: 4.6.7
     optionalDependencies:
-      expo-constants: 58.0.16(9dc5af0bf0fa8048586b0166f71c4a82)
-      expo-linking: 58.0.18(57721fc75cd929d98f89fd3fa6339191)
-      expo-network: 58.0.6(29a78205737a74b842fb15e68a394e86)
-      expo-secure-store: 58.0.4(58df73058e2484ed331d73c98aff6013)
-      expo-web-browser: 58.1.0(58df73058e2484ed331d73c98aff6013)
+      expo-constants: 58.0.16(43ce191191acfee1285799a856238cb4)
+      expo-linking: 58.0.18(f68bd603ebe82a8f8d108eac18f9e756)
+      expo-network: 58.0.6(dc977c211669c017357293bfd09b6532)
+      expo-secure-store: 58.0.4(e052b6eddbe3ff845a15841ac05fcf26)
+      expo-web-browser: 58.1.0(e052b6eddbe3ff845a15841ac05fcf26)
     transitivePeerDependencies:
       - '@babel/core'
       - '@expo/dom-webview'
@@ -8713,19 +8716,19 @@ snapshots:
       - react-native-webview
       - react-native-worklets
 
-  '@better-auth/expo@1.7.32(f9aa2eef6a9cf6cf7bd20dc602713694)':
+  '@better-auth/expo@1.7.32(fadc7ced90290e1dd8501a89d82a717c)':
     dependencies:
       '@better-auth/core': 1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.2.19)(kysely@0.29.9)(nanostores@1.5.5)
       '@better-fetch/fetch': 1.3.3
-      better-auth: 1.7.32(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@4.1.12)
+      better-auth: 1.7.32(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261223.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@4.1.12)
       better-call: 1.4.6(zod@4.6.7)
       zod: 4.6.7
     optionalDependencies:
-      expo-constants: 58.0.16(43ce191191acfee1285799a856238cb4)
-      expo-linking: 58.0.18(f68bd603ebe82a8f8d108eac18f9e756)
-      expo-network: 58.0.6(dc977c211669c017357293bfd09b6532)
-      expo-secure-store: 58.0.4(e052b6eddbe3ff845a15841ac05fcf26)
-      expo-web-browser: 58.1.0(e052b6eddbe3ff845a15841ac05fcf26)
+      expo-constants: 58.0.16(9dc5af0bf0fa8048586b0166f71c4a82)
+      expo-linking: 58.0.18(57721fc75cd929d98f89fd3fa6339191)
+      expo-network: 58.0.6(29a78205737a74b842fb15e68a394e86)
+      expo-secure-store: 58.0.4(58df73058e2484ed331d73c98aff6013)
+      expo-web-browser: 58.1.0(58df73058e2484ed331d73c98aff6013)
     transitivePeerDependencies:
       - '@babel/core'
       - '@expo/dom-webview'
@@ -8822,6 +8825,8 @@ snapshots:
     optional: true
 
   '@cloudflare/workers-types@5.20261217.1': {}
+
+  '@cloudflare/workers-types@5.20261223.1': {}
 
   '@cloudflare/workers-utils@0.67.1(vitest@4.1.12)':
     dependencies:
@@ -12235,10 +12240,10 @@ snapshots:
 
   baseline-browser-mapping@2.11.41: {}
 
-  better-auth@1.7.32(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@4.1.12):
+  better-auth@1.7.32(@opentelemetry/api@1.10.0)(@types/react@19.3.4)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261223.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@4.1.12):
     dependencies:
       '@better-auth/core': 1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.2.19)(kysely@0.29.9)(nanostores@1.5.5)
-      '@better-auth/drizzle-adapter': 1.7.32(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.2.19)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))
+      '@better-auth/drizzle-adapter': 1.7.32(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.2.19)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261223.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9))
       '@better-auth/kysely-adapter': 1.7.32(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.2.19)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(kysely@0.29.9)
       '@better-auth/memory-adapter': 1.7.32(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.2.19)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)
       '@better-auth/mongo-adapter': 1.7.32(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@opentelemetry/api@1.10.0)(better-call@1.4.6(zod@4.6.7))(jose@6.2.19)(kysely@0.29.9)(nanostores@1.5.5))(@better-auth/utils@0.5.3)
@@ -12257,7 +12262,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.4
       drizzle-kit: 0.31.11
-      drizzle-orm: 0.45.4(@cloudflare/workers-types@5.20261217.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9)
+      drizzle-orm: 0.45.4(@cloudflare/workers-types@5.20261223.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       vitest: 4.1.12(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-playwright@4.1.12)(@vitest/coverage-v8@4.1.12)(happy-dom@21.0.4)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -12602,9 +12607,9 @@ snapshots:
       esbuild: 0.25.12
       tsx: 4.23.15
 
-  drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261217.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9):
+  drizzle-orm@0.45.4(@cloudflare/workers-types@5.20261223.1)(@libsql/client@0.18.0)(@opentelemetry/api@1.10.0)(kysely@0.29.9):
     optionalDependencies:
-      '@cloudflare/workers-types': 5.20261217.1
+      '@cloudflare/workers-types': 5.20261223.1
       '@libsql/client': 0.18.0
       '@opentelemetry/api': 1.10.0
       kysely: 0.29.9
