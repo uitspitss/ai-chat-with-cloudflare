@@ -53,26 +53,24 @@ export function MessageParts({ message, align }: { message: UIMessage; align: "s
       {message.parts.map((part, index) => {
         const key = `${message.id}-${index}`;
 
-        return (
-          match(part)
-            .with({ type: "text" }, (p) => (
-              <Bubble key={key} align={align} variant={variant}>
-                <BubbleContent className="whitespace-pre-wrap">{p.text}</BubbleContent>
-              </Bubble>
-            ))
-            .with({ type: "reasoning" }, (p) => (
-              <Bubble key={key} align={align} variant="ghost">
-                <BubbleContent className="text-muted-foreground whitespace-pre-wrap italic">
-                  {p.text}
-                </BubbleContent>
-              </Bubble>
-            ))
-            // ai@7 のツール part は "tool-<ツール名>"（動的ツールは "dynamic-tool"）
-            .with({ type: P.string.startsWith("tool-") }, { type: "dynamic-tool" }, (p) => (
-              <ToolCall key={key} part={p as ToolPart} />
-            ))
-            .otherwise(() => null)
-        );
+        // ai@7 のツール part は "tool-<ツール名>"（動的ツールは "dynamic-tool"）
+        return match(part)
+          .with({ type: "text" }, (p) => (
+            <Bubble key={key} align={align} variant={variant}>
+              <BubbleContent className="whitespace-pre-wrap">{p.text}</BubbleContent>
+            </Bubble>
+          ))
+          .with({ type: "reasoning" }, (p) => (
+            <Bubble key={key} align={align} variant="ghost">
+              <BubbleContent className="text-muted-foreground whitespace-pre-wrap italic">
+                {p.text}
+              </BubbleContent>
+            </Bubble>
+          ))
+          .with({ type: P.string.startsWith("tool-") }, { type: "dynamic-tool" }, (p) => (
+            <ToolCall key={key} part={p as ToolPart} />
+          ))
+          .otherwise(() => null);
       })}
     </>
   );
